@@ -159,14 +159,14 @@
       flex-shrink: 0;
       display: flex; align-items: center; justify-content: center;
       font-size: 2rem;
+      overflow: hidden;
+      background: var(--border);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.35);
     }
-
-    /* ── APP ICON FARBEN ──
-       Für jede neue App eine neue Klasse hinzufügen, z.B.:
-       .app-icon-app2 { background: linear-gradient(135deg, #0ea5e9, #06b6d4); }
-    ── */
-    .app-icon-lingua {
-      background: linear-gradient(135deg, #5b4fcf 0%, #8b5cf6 50%, #c084fc 100%);
+    .app-icon img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .app-header-text h3 {
@@ -316,7 +316,7 @@
 
   <div class="hero">
     <p class="hero-label">Independent App Developer</p>
-    <h1>Apps, die <em>wirklich</em><br>funktionieren.</h1>
+    <h1>Apps, die <em>einfach</em><br>funktionieren.</h1>
     <p class="hero-sub">
       Ich entwickle einfache, zuverlässige Apps für iPhone, iPad und Mac –
       ohne Schnickschnack, ohne unnötige Berechtigungen.
@@ -346,7 +346,7 @@
     <!-- APP: LinguaReader -->
     <div class="app-card">
       <div class="app-card-header">
-        <div class="app-icon app-icon-lingua">📚</div>
+        <div class="app-icon"><img src="icons/lingua.png" alt="LinguaReader Icon" /></div>
         <div class="app-header-text">
           <h3>LinguaReader</h3>
           <span class="app-tagline">Sprachen lernen durch echtes Lesen</span>
@@ -390,6 +390,354 @@
         <span class="tag">Schriftgröße anpassbar</span>
         <span class="tag-gray tag">macOS 14+</span>
         <span class="tag-gray tag">iPadOS 16+</span>
+      </div>
+    </div>
+
+    <!-- APP: Marginalia -->
+    <div class="app-card">
+      <div class="app-card-header">
+        <div class="app-icon"><img src="icons/marginalia.png" alt="Marginalia Icon" /></div>
+        <div class="app-header-text">
+          <h3>Marginalia</h3>
+          <span class="app-tagline">Deine Buch-Highlights, endlich an einem Ort</span>
+        </div>
+      </div>
+
+      <div class="app-desc">
+        <p>
+          Marginalia sammelt die Textstellen, die du in deinen Büchern markiert hast, aus verschiedenen
+          Quellen und macht sie durchsuchbar, sortierbar und exportierbar. Highlights werden automatisch
+          aus Apple Books importiert – inklusive Titel, Farbe, Notiz und Erstellungsdatum – und auch
+          Markierungen aus PDF-Dateien werden erkannt und übernommen.
+        </p>
+      </div>
+
+      <div class="app-modes">
+        <div class="mode-item">
+          <h4>📚 Mehrere Ansichten</h4>
+          <p>Nach Buch, nach Farbe, als Timeline oder als komplette Sammlung mit Filtern – dazu eine globale Suche über Text, Titel, Kapitel und Notizen.</p>
+        </div>
+        <div class="mode-item">
+          <h4>📝 Eigene Notizen</h4>
+          <p>Zu jedem Highlight lässt sich eine eigene Notiz hinzufügen, bearbeiten oder löschen – unabhängig von der Quelle.</p>
+        </div>
+        <div class="mode-item">
+          <h4>⇩ Flexibler Export</h4>
+          <p>Ganze Bibliothek oder einzelnes Buch als PDF, Markdown, HTML, Text oder CSV – etwa für Karteikarten-Apps wie Anki.</p>
+        </div>
+      </div>
+
+      <div class="app-meta">
+        <span class="tag">Apple-Books-Import</span>
+        <span class="tag">PDF-Highlights</span>
+        <span class="tag">Automatischer Sync</span>
+        <span class="tag">Deutsch & Englisch</span>
+        <span class="tag-gray tag">macOS</span>
+      </div>
+    </div>
+
+    <!-- APP: English+ Pro -->
+    <div class="app-card">
+      <div class="app-card-header">
+        <div class="app-icon"><img src="icons/englischpro.png" alt="English+ Pro Icon" /></div>
+        <div class="app-header-text">
+          <h3>English+ Pro</h3>
+          <span class="app-tagline">Alltagsenglisch lernen, wie es wirklich gesprochen wird</span>
+        </div>
+      </div>
+
+      <div class="app-desc">
+        <p>
+          English+ Pro lehrt genau das, was in klassischen Sprachkursen oft zu kurz kommt: die 1.000
+          wichtigsten Redewendungen und umgangssprachlichen Sätze des echten englischen Alltags – von
+          Smalltalk über Business-Englisch bis zu Redewendungen, die man sonst nur durch jahrelanges
+          Zuhören lernt. Jeder Satz kommt mit deutscher Übersetzung und, wo hilfreich, einem kurzen
+          Kontext-Hinweis.
+        </p>
+      </div>
+
+      <div class="app-modes">
+        <div class="mode-item">
+          <h4>🎙️ Aussprache-Bewertung</h4>
+          <p>Nachsprechen, aufnehmen, sofort bewerten lassen – kostenlos & offline oder mit echter phonembasierter Pro-Analyse pro Wort.</p>
+        </div>
+        <div class="mode-item">
+          <h4>🔁 Zwei Lernrichtungen</h4>
+          <p>Klassisch Englisch → Deutsch, oder umgekehrt frei aus dem Gedächtnis sprechen – für aktives statt nur passives Lernen.</p>
+        </div>
+        <div class="mode-item">
+          <h4>🎯 Quiz & Wiederholung</h4>
+          <p>Multiple-Choice-Quiz pro Kategorie, intelligentes Wiederholen unsicherer Sätze, Favoriten und Lernstreak.</p>
+        </div>
+      </div>
+
+      <div class="app-meta">
+        <span class="tag">1.000 Sätze</span>
+        <span class="tag">31 Kategorien</span>
+        <span class="tag">Muttersprachliche Sprachausgabe</span>
+        <span class="tag">Free & Pro</span>
+        <span class="tag-gray tag">iPhone</span>
+        <span class="tag-gray tag">iPad</span>
+        <span class="tag-gray tag">Mac</span>
+      </div>
+    </div>
+
+    <!-- APP: LyricFlow2 -->
+    <div class="app-card">
+      <div class="app-card-header">
+        <div class="app-icon"><img src="icons/lyricflow2.png" alt="LyricFlow2 Icon" /></div>
+        <div class="app-header-text">
+          <h3>LyricFlow2</h3>
+          <span class="app-tagline">Karaoke-Videos in Profi-Qualität, direkt auf dem Mac</span>
+        </div>
+      </div>
+
+      <div class="app-desc">
+        <p>
+          LyricFlow2 verwandelt jeden Song in ein professionelles Karaoke-Video – mit wortgenauer
+          Textsynchronisation, individuellem Design und Export in Sekundenschnelle vorbereitet. Kein
+          Video-Schnittprogramm, keine Kompromisse: einfach Audio und Text rein, Design anpassen,
+          exportieren.
+        </p>
+      </div>
+
+      <div class="app-modes">
+        <div class="mode-item">
+          <h4>🎚️ Zwei Sync-Engines</h4>
+          <p>Native Spracherkennung oder eigens entwickeltes Forced Alignment (CTC, on-device) mit Gesangsseparation – pro Song frei wählbar.</p>
+        </div>
+        <div class="mode-item">
+          <h4>🎨 Individuelles Design</h4>
+          <p>Farbverläufe, eigene Hintergrundbilder, automatische Farbharmonie aus dem Songcover, Vignette, Ken-Burns-Effekt und audio-reaktiver Glow.</p>
+        </div>
+        <div class="mode-item">
+          <h4>⇩ Flexibler Export</h4>
+          <p>MP4 und MOV, H.264 und HEVC, frei wählbare Bildrate, mit Live-Fortschritt und Restzeit-Schätzung.</p>
+        </div>
+      </div>
+
+      <div class="app-meta">
+        <span class="tag">Forced Alignment</span>
+        <span class="tag">Design-Presets</span>
+        <span class="tag">Ken-Burns-Effekt</span>
+        <span class="tag">Audio-reaktiv</span>
+        <span class="tag-gray tag">macOS</span>
+      </div>
+    </div>
+
+    <!-- APP: LyricFlow -->
+    <div class="app-card">
+      <div class="app-card-header">
+        <div class="app-icon"><img src="icons/lyricflow.png" alt="LyricFlow Icon" /></div>
+        <div class="app-header-text">
+          <h3>LyricFlow</h3>
+          <span class="app-tagline">Aus Song und Liedtext wird ein professionelles Karaoke-Video</span>
+        </div>
+      </div>
+
+      <div class="app-desc">
+        <p>
+          LyricFlow synchronisiert MP3- oder WAV-Dateien automatisch mit dem passenden Liedtext und
+          erzeugt daraus hochwertige Karaoke-Videos im Apple-Music-Stil – wortgenau, mit laufendem
+          Wisch-Effekt statt starrer Untertitel. Statt zu raten, was gesungen wird, nutzt LyricFlow
+          echtes Forced Alignment: Der Liedtext ist bereits bekannt, die App findet nur noch heraus,
+          wann jedes Wort im Audio vorkommt – robuster als klassische Spracherkennung und dadurch
+          ideal für Musiker:innen und alle, die mit KI-generierter Musik arbeiten.
+        </p>
+      </div>
+
+      <div class="app-modes">
+        <div class="mode-item">
+          <h4>🎤 Echte Stimmtrennung</h4>
+          <p>Gesang wird vor der Analyse vom Rest des Songs getrennt – on-device oder mit separat mitgebrachter Vocals-Spur für maximale Präzision.</p>
+        </div>
+        <div class="mode-item">
+          <h4>✂️ Timeline-Editor</h4>
+          <p>Wellenform, verschiebbare Wortblöcke und manueller Feinschliff für den letzten Schliff an Einzelstellen.</p>
+        </div>
+        <div class="mode-item">
+          <h4>📦 Batch-Verarbeitung</h4>
+          <p>Ganze Ordner mit mehreren Songs auf einmal verarbeiten, inklusive automatischer Erkennung passender Text- und Vocals-Dateien.</p>
+        </div>
+      </div>
+
+      <div class="app-meta">
+        <span class="tag">1080p & 4K</span>
+        <span class="tag">LRC & SRT Export</span>
+        <span class="tag">100% lokal</span>
+        <span class="tag">Suno-Metadaten</span>
+        <span class="tag-gray tag">macOS</span>
+      </div>
+    </div>
+
+    <!-- APP: Comic Bubble Editor -->
+    <div class="app-card">
+      <div class="app-card-header">
+        <div class="app-icon"><img src="icons/comicbubble.png" alt="Comic Bubble Editor Icon" /></div>
+        <div class="app-header-text">
+          <h3>Comic Bubble Editor</h3>
+          <span class="app-tagline">Sprechblasen bearbeiten wie ein Profi</span>
+        </div>
+      </div>
+
+      <div class="app-desc">
+        <p>
+          Der Comic Bubble Editor ist eine native Mac-App für alle, die eigene Comics erstellen – ob mit
+          KI-generierten Panels oder klassisch gezeichnet. Er löst ein Problem, das bisher mühsam in
+          Bildbearbeitungsprogrammen gelöst werden musste: Sprechblasen-Texte austauschen, Zipfel neu
+          ausrichten und ganze Blasen frei im Bild platzieren – alles direkt am fertigen Comic-Panel.
+        </p>
+      </div>
+
+      <div class="app-modes">
+        <div class="mode-item">
+          <h4>💬 Sprechblasen frei gestalten</h4>
+          <p>Vier Vorlagen (Rede oval, Rede eckig, Schrei, Gedankenblase), Text, Schriftart, -größe und -farbe frei wählbar, Zipfel per Fingertipp neu ausrichten.</p>
+        </div>
+        <div class="mode-item">
+          <h4>🪄 Magic Wand & OCR</h4>
+          <p>Automatische Erkennung vorhandener Sprechblasen samt sauberem Ausschneiden, plus Texterkennung mit Ersetzungsvorschlag.</p>
+        </div>
+        <div class="mode-item">
+          <h4>✨ Retusche & KI-Auffüllen</h4>
+          <p>Stempel-Werkzeug wie in professionellen Bildbearbeitungsprogrammen, dazu optionales KI-gestütztes Auffüllen – komplett lokal auf dem Mac.</p>
+        </div>
+      </div>
+
+      <div class="app-meta">
+        <span class="tag">Magic Wand</span>
+        <span class="tag">OCR-Erkennung</span>
+        <span class="tag">Unbegrenztes Rückgängig</span>
+        <span class="tag">PNG-Export</span>
+        <span class="tag-gray tag">macOS</span>
+      </div>
+    </div>
+
+    <!-- APP: YTKanalPro2 -->
+    <div class="app-card">
+      <div class="app-card-header">
+        <div class="app-icon"><img src="icons/ytkanalpro2.png" alt="YTKanalPro2 Icon" /></div>
+        <div class="app-header-text">
+          <h3>YTKanalPro2</h3>
+          <span class="app-tagline">Deine YouTube-Kanal-Toolbox für Mac</span>
+        </div>
+      </div>
+
+      <div class="app-desc">
+        <p>
+          YTKanalPro2 ist eine native macOS-App, die YouTube-Kanäle herunterlädt, transkribiert und
+          automatisch zusammenfasst – komplett lokal auf dem Mac, ohne manuelle Terminal-Einrichtung.
+          Alle benötigten Werkzeuge (yt-dlp, FFmpeg, Whisper, JavaScript-Laufzeit) richtet die App beim
+          ersten Start automatisch ein und hält sie bei jedem Start selbstständig aktuell.
+        </p>
+      </div>
+
+      <div class="app-modes">
+        <div class="mode-item">
+          <h4>⬇️ Flexibler Download</h4>
+          <p>Ganze Kanäle, einzelne Videos oder gezielt Playlists, mit eigenem Ordner pro Kategorie und Turbo-Download durch parallele Verbindungen.</p>
+        </div>
+        <div class="mode-item">
+          <h4>📝 Drei Wege zur Transkription</h4>
+          <p>YouTube-Untertitel, lokales Whisper (offline & kostenlos) oder die Whisper-API für höchste Genauigkeit.</p>
+        </div>
+        <div class="mode-item">
+          <h4>✨ Drei Wege zur Zusammenfassung</h4>
+          <p>Claude API, Claude.ai Pro oder ein eingebettetes lokales KI-Modell – kombiniert oder pro Video, in einstellbarem Stil.</p>
+        </div>
+      </div>
+
+      <div class="app-meta">
+        <span class="tag">Null Einrichtungsaufwand</span>
+        <span class="tag">Private Kanäle</span>
+        <span class="tag">Lokal & offline möglich</span>
+        <span class="tag-gray tag">macOS</span>
+      </div>
+    </div>
+
+    <!-- APP: SystemData -->
+    <div class="app-card">
+      <div class="app-card-header">
+        <div class="app-icon"><img src="icons/systemdata.png" alt="SystemData Icon" /></div>
+        <div class="app-header-text">
+          <h3>SystemData</h3>
+          <span class="app-tagline">Versteckter Speicherplatz, sichtbar gemacht</span>
+        </div>
+      </div>
+
+      <div class="app-desc">
+        <p>
+          SystemData ist ein schlanker Menüleisten-Helfer, der versteckten Speicherplatz auf dem Mac
+          sichtbar macht und sicher freigibt. Die App lebt unauffällig in der Menüleiste – ein Klick
+          öffnet ein übersichtliches Popover, kein separates Fenster, kein Dock-Icon. Für alle, die genau
+          wissen wollen, was auf ihrem Mac wirklich Platz braucht, statt Apples oft trägem
+          „Systemdaten"-Wert blind zu vertrauen.
+        </p>
+      </div>
+
+      <div class="app-modes">
+        <div class="mode-item">
+          <h4>🎯 Gezielte Bereichsauswahl</h4>
+          <p>App-Caches, Logs, Xcode DerivedData & Archives, Simulator-Daten, Browser-Caches und mehr – einzeln oder gesammelt mit Live-Größenanzeige.</p>
+        </div>
+        <div class="mode-item">
+          <h4>🕰️ Time-Machine-Snapshots</h4>
+          <p>Lokale Snapshots – oft der größte unsichtbare Speicherfresser – geprüft und sicher gelöscht, ohne die eigentliche Sicherung zu berühren.</p>
+        </div>
+        <div class="mode-item">
+          <h4>🛡️ Schutz vor Fehlklicks</h4>
+          <p>Echte Backups sind klar markiert und von Sammelaktionen ausgeschlossen, jeder Löschvorgang wird vorher mit genauer Größe bestätigt.</p>
+        </div>
+      </div>
+
+      <div class="app-meta">
+        <span class="tag">Menüleisten-App</span>
+        <span class="tag">Swift & AppKit</span>
+        <span class="tag">Keine Telemetrie</span>
+        <span class="tag-gray tag">macOS</span>
+      </div>
+    </div>
+
+    <!-- APP: BuildForge -->
+    <div class="app-card">
+      <div class="app-card-header">
+        <div class="app-icon"><img src="icons/buildforge.png" alt="BuildForge Icon" /></div>
+        <div class="app-header-text">
+          <h3>BuildForge</h3>
+          <span class="app-tagline">Der komplette Release-Prozess, automatisiert</span>
+        </div>
+      </div>
+
+      <div class="app-desc">
+        <p>
+          BuildForge automatisiert den kompletten Release-Prozess für Xcode-Projekte – vom Quellcode bis
+          zur fertigen, notarisierten Installer-Datei. Wer mehrere eigene Mac- und iOS-Apps pflegt, kennt
+          das Problem: Jedes Release bedeutet dieselben mühsamen Schritte von Hand – archivieren,
+          signieren, exportieren, ein DMG bauen, notarisieren, hochladen. BuildForge übernimmt genau das,
+          für beliebig viele Projekte auf einmal.
+        </p>
+      </div>
+
+      <div class="app-modes">
+        <div class="mode-item">
+          <h4>💿 Ein-Klick-DMG</h4>
+          <p>Fertige Installer-Images mit Drag-&-Drop-Layout, automatisch generierten Hintergrundbildern und vollautomatischer Notarisierung.</p>
+        </div>
+        <div class="mode-item">
+          <h4>⬆️ App Store & TestFlight</h4>
+          <p>Export und Upload zu App Store Connect direkt aus der App heraus, für macOS- und iOS-Projekte mit korrektem Team- und Signing-Handling.</p>
+        </div>
+        <div class="mode-item">
+          <h4>🧪 Sicherer Dry-Run</h4>
+          <p>Komplette Build-Pipeline testen, ohne dass wirklich etwas gebaut, exportiert oder hochgeladen wird – plus Live-Status pro Projekt.</p>
+        </div>
+      </div>
+
+      <div class="app-meta">
+        <span class="tag">Projekt-Erkennung</span>
+        <span class="tag">Auto-Notarisierung</span>
+        <span class="tag">Dry-Run-Modus</span>
+        <span class="tag-gray tag">macOS</span>
       </div>
     </div>
 
